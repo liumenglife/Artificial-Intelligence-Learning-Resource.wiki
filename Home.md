@@ -4,7 +4,7 @@
 http://cpmarkchang.logdown.com/
 https://ckmarkoh.github.io/blog/archives/
 ### 1.2 李宏毅
-####1.2.1 线性代数
+1.2.1 线性代数
 http://speech.ee.ntu.edu.tw/~tlkagk/courses_LA16.html
 1.2.2 深度学习
 https://www.youtube.com/watch?v=fegAeph9UaA&list=PLJV_el3uVTsPy9oCRY30oBPNLCo89yu49
